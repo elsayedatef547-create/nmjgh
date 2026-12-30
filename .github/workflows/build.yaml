@@ -1,8 +1,7 @@
 # GitHub Actions: بناء InvoiceScanner (OASIS) كملف IPA غير موقّع (للتثبيت عبر AltStore / Sideloadly / TrollStore)
 # ضع الملف في:  .github/workflows/build.yaml
 # التشغيل: يدويًا من تبويب Actions (Run workflow) أو تلقائيًا عند أي push على main/master.
-name: Build iOS 
-
+name: Build iOS IPA
 
 on:
   push:
